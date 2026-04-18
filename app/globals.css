@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Cinzel', 'Noto Sans KR', serif;
+  --font-body: 'Noto Sans KR', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Theme-aware tokens — dark by default */
+  --page-bg-deep: #010a13;
+  --page-bg-glow: rgba(9, 20, 40, 0.8);
+  --page-text: #c8aa6e;
+}
+
+/* ---- Light mode (parchment) ----
+   The site's identity is Hextech-dark. Light mode is a secondary
+   reading surface — warm parchment base, deep gold ink — suitable
+   for long reading sessions in bright environments. Core brand
+   colors (gold, team colors) stay consistent. */
+html[data-theme='light'] {
+  --page-bg-deep: #f4eadb;
+  --page-bg-glow: rgba(200, 170, 110, 0.2);
+  --page-text: #5a4418;
+}
+
+html[data-theme='light'] body {
+  background: var(--page-bg-deep) !important;
+  background-image: radial-gradient(ellipse at top, var(--page-bg-glow) 0%, var(--page-bg-deep) 70%) !important;
+  color: #5a4418 !important;
+}
+
+html[data-theme='light'] h1,
+html[data-theme='light'] h2,
+html[data-theme='light'] h3,
+html[data-theme='light'] h4 {
+  color: #3b2a0a !important;
+}
+
+html[data-theme='light'] .text-gold-bright { color: #3b2a0a !important; }
+html[data-theme='light'] .text-gold { color: #6b4e13 !important; }
+html[data-theme='light'] .text-gold-muted { color: #8a7239 !important; }
+html[data-theme='light'] .text-gold-dark { color: #a89260 !important; }
+
+html[data-theme='light'] .bg-bg-deep { background: #f4eadb !important; }
+html[data-theme='light'] .bg-bg-primary { background: #ede0c9 !important; }
+html[data-theme='light'] .bg-bg-secondary { background: #e8d9bd !important; }
+html[data-theme='light'] .bg-bg-tertiary { background: #e2d1b0 !important; }
+html[data-theme='light'] .bg-bg-surface { background: #d4c196 !important; }
+
+html[data-theme='light'] .border-dim { border-color: #c7b485 !important; }
+html[data-theme='light'] .bg-hex-grid {
+  background-image:
+    linear-gradient(rgba(120, 90, 40, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 90, 40, 0.06) 1px, transparent 1px);
+}
+
+html[data-theme='light'] .site-header,
+html[data-theme='light'] header.site-header,
+html[data-theme='light'] header {
+  background: rgba(244, 234, 219, 0.92) !important;
+}
+
+html[data-theme='light'] .hex-frame {
+  background: linear-gradient(180deg, #ede0c9 0%, #e8d9bd 100%) !important;
+}
+
+html[data-theme='light'] .hex-frame-plain {
+  background: #ede0c9 !important;
+}
+
+html[data-theme='light'] ::selection {
+  background: #6b4e13;
+  color: #f4eadb;
+}
+
+/* Locale switcher active state in light mode needs inversion */
+html[data-theme='light'] [role='radio'][aria-checked='true'] {
+  background: #6b4e13 !important;
+  color: #f4eadb !important;
+}
+
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bg-deep text-gold font-body font-light;
+    background-image:
+      radial-gradient(ellipse at top, rgba(9, 20, 40, 0.8) 0%, #010a13 70%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-gold-bright;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+  }
+
+  h1 { @apply text-4xl leading-tight; }
+  h2 { @apply text-2xl leading-tight; }
+  h3 { @apply text-xl; }
+
+  ::selection {
+    @apply bg-gold text-bg-deep;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-primary;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #785a28;
+    border: 1px solid #c8aa6e;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gold;
+  }
+}
+
+@layer components {
+  /* Eyebrow label */
+  .eyebrow {
+    @apply font-mono uppercase text-gold-dark;
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+  }
+  .eyebrow-gold {
+    @apply eyebrow text-gold;
+  }
+
+  /* Hextech ornamental frame */
+  .hex-frame {
+    @apply relative bg-gradient-to-b from-bg-primary to-bg-secondary border p-5;
+    border-color: rgba(200, 170, 110, 0.35);
+  }
+  .hex-frame::before,
+  .hex-frame::after {
+    content: '';
+    @apply absolute w-[14px] h-[14px] bg-bg-deep border border-gold;
+  }
+  .hex-frame::before {
+    top: -7px; left: -7px;
+    transform: rotate(45deg);
+    border-right: none;
+    border-bottom: none;
+  }
+  .hex-frame::after {
+    bottom: -7px; right: -7px;
+    transform: rotate(45deg);
+    border-left: none;
+    border-top: none;
+  }
+
+  .hex-frame-plain {
+    @apply bg-bg-primary border p-4;
+    border-color: #1e2a3f;
+  }
+
+  /* Gold divider */
+  .gold-divider {
+    @apply flex items-center gap-3 my-6;
+  }
+  .gold-divider::before,
+  .gold-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #c8aa6e 50%, transparent);
+  }
+
+  /* Hextech button */
+  .btn {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 font-display uppercase
+           text-xs tracking-widest border border-gold text-gold bg-transparent
+           cursor-pointer transition-all duration-200;
+    clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  }
+  .btn:hover {
+    @apply bg-gold text-bg-primary;
+  }
+  .btn-primary {
+    @apply btn bg-gold text-bg-primary font-semibold;
+  }
+  .btn-primary:hover {
+    @apply bg-gold-bright text-bg-deep;
+  }
+
+  /* Team crest (hex shape) */
+  .team-crest {
+    @apply flex items-center justify-center font-display font-bold text-bg-deep;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 font-mono border border-current;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+  }
+
+  /* Filter chip */
+  .chip {
+    @apply inline-flex items-center px-3 py-1.5 font-mono uppercase text-xs
+           border border-dim text-gold-muted cursor-pointer transition-all;
+    letter-spacing: 0.15em;
+  }
+  .chip:hover {
+    @apply border-gold-soft text-gold;
+  }
+  .chip.active {
+    @apply border-gold text-gold-bright bg-bg-primary;
+  }
+}
