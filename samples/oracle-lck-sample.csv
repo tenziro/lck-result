@@ -1,11 +1,901 @@
-gameid,date,league,split,patch,side,position,playername,playerid,teamname,teamid,champion,ban1,ban2,ban3,ban4,ban5,gamelength,result,kills,deaths,assists,teamkills,teamdeaths,doublekills,triplekills,quadrakills,pentakills,firstblood,firstbloodkill,firstbloodassist,firstbloodvictim,team_kpm,ckpm,firstdragon,dragons,opp_dragons,elementaldrakes,opp_elementaldrakes,infernals,mountains,clouds,oceans,chemtechs,hextechs,dragons_type_unknown,elders,opp_elders,firstherald,heralds,opp_heralds,firstbaron,barons,opp_barons,firsttower,towers,opp_towers,firstmidtower,firsttothreetowers,turretplates,opp_turretplates,inhibitors,opp_inhibitors,damagetochampions,dpm,damageshare,damagetakenperminute,damagemitigatedperminute,wardsplaced,wpm,wardskilled,wcpm,controlwardsbought,visionscore,vspm,totalgold,earnedgold,earned_gpm,earnedgoldshare,goldspent,gspd,total_cs,minionkills,monsterkills,monsterkillsownjungle,monsterkillsenemyjungle,cspm,goldat10,xpat10,csat10,opp_goldat10,opp_xpat10,opp_csat10,golddiffat10,xpdiffat10,csdiffat10,killsat10,assistsat10,deathsat10,opp_killsat10,opp_assistsat10,opp_deathsat10,goldat15,xpat15,csat15,opp_goldat15,opp_xpat15,opp_csat15,golddiffat15,xpdiffat15,csdiffat15,killsat15,assistsat15,deathsat15,opp_killsat15,opp_assistsat15,opp_deathsat15,goldat20,xpat20,csat20,opp_goldat20,opp_xpat20,opp_csat20,golddiffat20,xpdiffat20,csdiffat20,killsat20,assistsat20,deathsat20,opp_killsat20,opp_assistsat20,opp_deathsat20,goldat25,xpat25,csat25,opp_goldat25,opp_xpat25,opp_csat25,golddiffat25,xpdiffat25,csdiffat25,killsat25,assistsat25,deathsat25,opp_killsat25,opp_assistsat25,opp_deathsat25
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,Aphelios,Vi,Azir,Renekton,Nautilus,2145,1,3,1,4,14,9,1,0,0,0,0,0,0,0,0.39,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14820,414,21.2,528,412,18,0.50,4,0.11,6,42,1.17,12840,8420,235.4,22.8,11200,,248,204,44,42,2,6.93,3320,3840,84,3180,3620,78,140,220,6,0,1,0,0,0,0,5120,5820,128,4840,5500,118,280,320,10,2,1,0,1,1,0,7240,8340,172,6820,7820,158,420,520,14,3,1,0,2,2,1,9180,10620,212,8420,9880,196,760,740,16,3,1,1,2,3,1
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,Aphelios,Vi,Azir,Renekton,Nautilus,2145,1,4,2,8,14,9,0,1,0,0,0,0,0,0,0.39,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11240,314,16.1,398,184,12,0.34,8,0.22,4,38,1.06,9840,5820,162.8,15.8,8400,,148,42,106,80,26,4.14,3180,3420,52,3100,3380,50,80,40,2,0,1,0,0,0,0,4820,5280,78,4640,5120,74,180,160,4,1,2,0,0,0,0,6840,7820,108,6440,7520,102,400,300,6,2,3,0,1,1,1,8640,9420,138,7980,8920,128,660,500,10,3,4,1,2,2,1
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,Aphelios,Vi,Azir,Renekton,Nautilus,2145,1,5,0,6,14,9,1,0,0,0,0,0,0,0,0.39,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,18240,510,26.1,412,128,8,0.22,3,0.08,2,36,1.01,14820,10640,297.5,26.3,13200,,268,232,36,34,2,7.49,3420,3980,88,3240,3620,82,180,360,6,0,1,0,0,0,0,5420,6240,138,5020,5680,128,400,560,10,2,1,0,0,0,0,7620,8820,186,6940,7820,172,680,1000,14,3,2,0,1,1,0,10240,11820,230,9180,10420,210,1060,1400,20,4,2,0,1,2,0
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Aphelios,Aphelios,Vi,Azir,Renekton,Nautilus,2145,1,6,1,3,14,9,2,0,0,0,1,1,0,0,0.39,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16480,461,23.6,362,98,18,0.50,5,0.14,4,28,0.78,14280,10080,281.8,25.0,12800,,272,240,32,20,12,7.60,3520,3240,82,3420,3180,80,100,60,2,1,1,0,0,0,0,5680,5320,138,5420,5180,134,260,140,4,2,1,0,1,1,0,7920,7580,188,7520,7280,178,400,300,10,3,1,0,2,2,1,10240,10040,232,9640,9620,218,600,420,14,4,2,0,3,3,1
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rakan,Aphelios,Vi,Azir,Renekton,Nautilus,2145,1,0,2,10,14,9,0,0,0,0,0,0,0,0,0.39,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6240,175,8.9,698,284,52,1.45,4,0.11,18,72,2.01,7820,3620,101.3,9.0,7240,,42,40,2,0,2,1.17,2420,1840,24,2380,1720,22,40,120,2,0,1,0,0,0,0,3420,2840,32,3320,2780,30,100,60,2,1,1,0,0,0,0,4620,4140,38,4380,3920,36,240,220,2,2,2,0,0,0,0,5820,5420,42,5420,5180,40,400,240,2,3,4,0,1,1,0
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Red,top,Doran,oe:player:hle-doran,HLE,oe:team:hle,Gnar,K'Sante,Sejuani,Taliyah,Kai'Sa,Rakan,2145,0,1,3,2,9,14,0,0,0,0,0,0,0,1,0.25,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11840,331,17.0,452,380,22,0.62,3,0.08,5,38,1.06,10640,6240,174.5,16.5,9840,,228,198,30,28,2,6.37,3180,3620,82,3320,3840,84,-140,-220,-2,0,0,1,0,1,0,4840,5180,118,5120,5820,128,-280,-640,-10,0,0,1,2,1,0,6820,7280,158,7240,8340,172,-420,-1060,-14,0,0,2,3,1,0,9180,9420,198,9180,10620,212,0,-1200,-14,1,1,3,3,1,1
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Red,jng,Peanut,oe:player:hle-peanut,HLE,oe:team:hle,Sejuani,K'Sante,Sejuani,Taliyah,Kai'Sa,Rakan,2145,0,2,4,1,9,14,0,0,0,0,0,0,0,0,0.25,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8240,230,11.9,612,392,14,0.39,7,0.20,8,42,1.17,6840,3180,88.9,8.4,6240,,128,38,90,64,26,3.58,3080,3380,50,3180,3420,52,-100,-40,-2,0,0,0,0,1,1,4640,5120,74,4820,5280,78,-180,-160,-4,0,0,1,1,2,0,6440,7520,102,6840,7820,108,-400,-300,-6,1,1,3,2,3,0,7980,8920,128,8640,9420,138,-660,-500,-10,2,2,4,3,4,1
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Red,mid,Zeka,oe:player:hle-zeka,HLE,oe:team:hle,Taliyah,K'Sante,Sejuani,Taliyah,Kai'Sa,Rakan,2145,0,3,2,1,9,14,0,0,0,0,0,0,0,0,0.25,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15820,442,22.7,428,148,10,0.28,4,0.11,3,34,0.95,11240,7040,196.9,18.6,10240,,244,214,30,28,2,6.82,3240,3620,82,3420,3980,88,-180,-360,-6,0,0,0,0,1,0,5020,5680,128,5420,6240,138,-400,-560,-10,0,0,2,2,1,0,6940,7820,172,7620,8820,186,-680,-1000,-14,1,1,3,3,2,0,9180,10420,210,10240,11820,230,-1060,-1400,-20,2,2,4,4,2,0
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Red,bot,Viper,oe:player:hle-viper,HLE,oe:team:hle,Kai'Sa,K'Sante,Sejuani,Taliyah,Kai'Sa,Rakan,2145,0,2,3,2,9,14,0,0,0,0,0,0,0,0,0.25,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14240,398,20.5,342,82,16,0.45,4,0.11,3,26,0.73,12840,8640,241.6,22.8,11640,,258,228,30,22,8,7.21,3420,3180,80,3520,3240,82,-100,-60,-2,1,1,1,1,1,0,5420,5180,134,5680,5320,138,-260,-140,-4,1,1,2,2,1,0,7520,7280,178,7920,7580,188,-400,-300,-10,2,2,3,3,1,0,9640,9620,218,10240,10040,232,-600,-420,-14,3,3,4,4,2,0
-LCK-2026-0330-01,2026-03-30,LCK,Spring,26.07,Red,sup,Delight,oe:player:hle-delight,HLE,oe:team:hle,Nautilus,K'Sante,Sejuani,Taliyah,Kai'Sa,Rakan,2145,0,1,2,3,9,14,0,0,0,0,0,0,0,0,0.25,0.64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5840,163,8.4,742,218,58,1.62,5,0.14,16,68,1.90,6240,2840,79.4,7.1,5820,,38,36,2,0,2,1.06,2380,1720,22,2420,1840,24,-40,-120,-2,0,1,0,0,0,0,3320,2780,30,3420,2840,32,-100,-60,-2,0,1,1,1,1,0,4380,3920,36,4620,4140,38,-240,-220,-2,0,2,2,2,2,0,5420,5180,40,5820,5420,42,-400,-240,-2,1,3,4,3,4,0
+gameid,date,league,split,patch,side,position,playername,playerid,teamname,teamid,champion,gamelength,result,kills,deaths,assists,total_cs,totalgold,dpm,visionscore
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2521,1,5,2,4,312,13886,589,44
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Viego,2521,1,5,3,9,201,12954,437,54
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2521,1,4,1,7,284,15157,646,41
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2521,1,6,2,6,326,15310,860,37
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2521,1,1,2,9,43,10438,211,86
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2521,0,2,4,4,242,10638,400,28
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,2521,0,2,5,6,157,10674,296,42
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Azir,2521,0,4,2,4,209,10819,525,33
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2521,0,3,3,5,251,12269,557,27
+LCK-2026-001,2026-01-15,LCK,Spring,26.01,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Renata,2521,0,1,5,9,36,7574,155,65
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2187,0,2,4,4,236,11412,458,29
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Viego,2187,0,2,3,6,149,10460,349,34
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,2187,0,3,2,5,214,11397,548,30
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2187,0,3,3,4,248,12130,641,26
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rell,2187,0,1,3,10,33,7087,160,70
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Gnar,2187,1,5,2,5,310,13694,523,42
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2187,1,5,2,8,192,13002,480,53
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Corki,2187,1,4,1,6,295,14714,704,43
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Kai'Sa,2187,1,7,1,7,342,16089,823,37
+LCK-2026-002,2026-01-16,LCK,Spring,26.01,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2187,1,1,2,11,45,10613,195,84
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Renekton,2177,1,4,2,5,297,14335,561,42
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Viego,2177,1,7,2,7,218,13622,467,57
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,2177,1,4,1,6,291,14703,720,49
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2177,1,9,2,6,327,15060,752,37
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2177,1,2,3,13,47,10873,222,94
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2177,0,2,5,4,224,11322,436,28
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Sejuani,2177,0,2,4,5,143,10252,338,43
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2177,0,3,3,4,218,10452,479,31
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2177,0,4,3,5,270,11357,615,27
+LCK-2026-003,2026-01-17,LCK,Spring,26.01,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Renata,2177,0,1,4,8,33,7429,142,68
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Renekton,2436,1,5,2,4,287,13616,626,36
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,2436,1,5,2,7,217,12668,426,48
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Sylas,2436,1,6,1,7,316,15311,755,44
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2436,1,7,1,5,329,15036,767,38
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2436,1,1,3,9,45,10098,198,100
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Renekton,2436,0,2,5,4,221,10654,456,33
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Sejuani,2436,0,3,5,6,153,10407,326,40
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Sylas,2436,0,3,3,5,234,10733,541,34
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Kai'Sa,2436,0,3,3,4,274,11745,576,27
+LCK-2026-004,2026-01-18,LCK,Spring,26.01,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,2436,0,1,5,9,32,7405,167,68
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,2556,1,5,2,4,327,15243,580,40
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Viego,2556,1,6,3,9,205,13454,447,55
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Sylas,2556,1,4,1,5,287,14670,760,47
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2556,1,5,1,5,361,15544,862,38
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rakan,2556,1,2,2,10,47,9946,206,87
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,2556,0,2,4,3,233,10002,449,31
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Sejuani,2556,0,2,3,5,149,9639,306,43
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,2556,0,3,3,5,209,11439,558,31
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Ezreal,2556,0,4,3,4,243,12387,587,30
+LCK-2026-005,2026-01-19,LCK,Spring,26.01,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Rakan,2556,0,1,5,7,32,7710,158,63
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,2089,1,5,2,5,297,15285,578,43
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,2089,1,7,2,7,193,13216,456,55
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2089,1,7,1,5,311,14967,669,48
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2089,1,5,2,5,349,16121,824,37
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2089,1,1,3,13,45,9892,208,98
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jayce,2089,0,2,4,3,213,11201,413,29
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2089,0,3,3,6,143,10634,340,40
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,2089,0,2,3,4,225,11071,524,32
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,2089,0,2,3,3,267,11335,579,29
+LCK-2026-006,2026-01-20,LCK,Spring,26.01,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2089,0,1,4,10,34,7129,155,68
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Renekton,2362,1,3,2,5,331,15093,573,35
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Viego,2362,1,4,2,8,213,13682,447,56
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2362,1,7,2,7,319,15976,757,40
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2362,1,9,1,6,370,16533,849,35
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rakan,2362,1,1,3,12,44,9816,202,97
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2362,0,2,4,4,225,10841,465,29
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2362,0,3,3,6,162,9660,329,42
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Sylas,2362,0,3,3,4,219,10991,530,36
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Jinx,2362,0,4,2,4,271,11782,606,29
+LCK-2026-007,2026-01-21,LCK,Spring,26.01,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,2362,0,1,4,10,32,7856,159,69
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2556,0,2,3,3,216,11278,383,26
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,2556,0,2,5,6,142,9888,344,37
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,2556,0,3,3,3,230,11199,564,33
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Aphelios,2556,0,4,3,4,247,11249,620,29
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rell,2556,0,1,5,8,34,7464,158,76
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Ornn,2556,1,5,2,5,311,15275,544,37
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,2556,1,7,2,10,192,13879,446,58
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,2556,1,7,1,7,296,14978,697,41
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Jinx,2556,1,9,1,5,351,15773,796,34
+LCK-2026-008,2026-01-22,LCK,Spring,26.01,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,2556,1,2,2,12,49,10486,222,91
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Blue,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,2345,1,5,2,4,295,13309,599,39
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Blue,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,2345,1,4,2,9,200,12640,433,54
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Blue,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,2345,1,6,1,5,310,14592,692,45
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Blue,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Kai'Sa,2345,1,8,1,5,343,17029,863,41
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Blue,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rakan,2345,1,1,2,12,48,11034,203,89
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,2345,0,3,4,3,213,11195,391,30
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2345,0,3,5,6,157,10067,349,42
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Ahri,2345,0,2,3,4,232,11110,521,31
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2345,0,3,3,5,274,11433,606,27
+LCK-2026-009,2026-01-23,LCK,Spring,26.01,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,2345,0,1,4,8,37,7331,151,60
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Jax,1858,1,4,2,5,308,14114,632,43
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,1858,1,5,2,7,210,13090,403,56
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Azir,1858,1,4,2,5,316,15118,651,45
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Varus,1858,1,6,2,5,376,15982,792,32
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,1858,1,1,2,11,45,9599,226,98
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,1858,0,2,4,4,240,11383,455,33
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,1858,0,3,4,7,146,9280,345,42
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,1858,0,2,2,3,241,11334,541,29
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Aphelios,1858,0,4,3,3,273,11412,598,26
+LCK-2026-010,2026-01-24,LCK,Spring,26.01,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rakan,1858,0,1,5,10,34,7312,139,73
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Jax,2911,1,5,3,5,294,14074,550,36
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,2911,1,6,2,9,210,12682,470,54
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2911,1,5,2,5,301,14059,776,40
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2911,1,7,1,6,347,15871,781,36
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Lulu,2911,1,1,2,12,47,10937,222,92
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2911,0,2,4,4,226,10138,466,33
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2911,0,4,5,5,153,10580,308,38
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Azir,2911,0,3,3,4,241,10324,574,34
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2911,0,3,2,4,250,11377,539,29
+LCK-2026-011,2026-01-25,LCK,Spring,26.02,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Nautilus,2911,0,1,3,10,32,7918,155,67
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Jax,2571,1,4,2,5,322,14733,573,39
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Sejuani,2571,1,7,2,8,204,13147,453,50
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Akali,2571,1,6,2,6,327,15780,771,45
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2571,1,7,2,5,328,16356,728,33
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Lulu,2571,1,1,2,10,45,11078,206,97
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2571,0,2,4,4,225,10236,387,31
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Sejuani,2571,0,3,4,5,156,10234,308,42
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Ahri,2571,0,3,3,4,239,10896,575,35
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2571,0,4,3,5,249,11219,635,26
+LCK-2026-012,2026-01-26,LCK,Spring,26.02,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Lulu,2571,0,1,4,8,34,7127,147,76
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2481,1,3,2,5,301,13917,632,42
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Vi,2481,1,5,2,7,219,14564,449,50
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Akali,2481,1,5,1,6,309,14622,711,43
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Kai'Sa,2481,1,8,1,6,367,16385,746,35
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,2481,1,2,2,12,48,10006,188,92
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Renekton,2481,0,2,4,3,234,10721,427,32
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Xin Zhao,2481,0,2,3,7,160,10065,296,36
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Sylas,2481,0,3,3,4,218,11254,551,34
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2481,0,3,3,5,267,12533,579,25
+LCK-2026-013,2026-01-27,LCK,Spring,26.02,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,2481,0,1,4,8,36,8188,160,76
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Aatrox,2754,1,4,2,5,334,14937,604,43
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,2754,1,7,2,8,220,13315,442,46
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2754,1,5,2,5,313,14325,753,41
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2754,1,6,1,7,375,15722,778,40
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Lulu,2754,1,1,2,10,47,10969,215,99
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Aatrox,2754,0,2,5,3,221,10485,402,33
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Maokai,2754,0,3,5,6,162,10702,337,35
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Akali,2754,0,3,3,4,236,10327,479,33
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,2754,0,3,3,5,248,11144,540,25
+LCK-2026-014,2026-01-28,LCK,Spring,26.02,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2754,0,1,5,8,34,7458,153,63
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2626,1,4,3,5,290,15226,576,42
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,2626,1,4,2,10,202,13026,412,52
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2626,1,5,1,6,285,14939,748,40
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Varus,2626,1,6,1,6,373,17013,826,36
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Renata,2626,1,1,3,10,47,10854,208,95
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jayce,2626,0,2,4,3,229,10190,414,29
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,2626,0,3,4,5,150,9759,306,41
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Sylas,2626,0,3,3,5,224,10367,534,29
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,2626,0,4,2,4,256,12380,604,27
+LCK-2026-015,2026-01-29,LCK,Spring,26.02,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Nautilus,2626,0,1,4,8,35,8142,166,73
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Jax,2570,1,3,2,5,320,14340,581,38
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,2570,1,7,2,8,222,14335,457,45
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Azir,2570,1,7,1,5,284,14784,682,47
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2570,1,7,1,7,342,16364,778,37
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Lulu,2570,1,2,2,11,44,9733,207,85
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Fiora,2570,0,2,4,4,234,11006,407,27
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2570,0,2,5,5,143,9394,309,38
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2570,0,2,3,5,225,11003,514,29
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2570,0,4,2,4,243,11069,558,29
+LCK-2026-016,2026-01-30,LCK,Spring,26.02,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Thresh,2570,0,1,4,8,35,7210,143,67
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2285,1,3,3,5,334,14294,566,39
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Sejuani,2285,1,7,2,7,220,14463,446,51
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2285,1,6,1,5,312,15908,696,49
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2285,1,9,1,6,345,15769,807,41
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Lulu,2285,1,1,2,10,43,10816,208,81
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,2285,0,2,5,3,235,10993,457,27
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,2285,0,3,4,7,160,10125,303,38
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,2285,0,3,3,4,241,10672,493,34
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,2285,0,3,2,4,245,12784,650,27
+LCK-2026-017,2026-01-31,LCK,Spring,26.02,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Lulu,2285,0,1,4,8,33,7415,141,76
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Blue,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Aatrox,2364,1,3,3,4,312,14722,625,39
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Blue,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Vi,2364,1,6,2,7,201,12792,474,55
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Blue,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Azir,2364,1,6,1,5,308,15509,668,49
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Blue,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2364,1,5,1,7,353,15442,730,40
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Blue,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,2364,1,2,2,11,45,9899,197,103
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Gragas,2364,0,2,3,3,219,10207,465,28
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,2364,0,3,4,7,154,10326,299,42
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Corki,2364,0,2,3,5,211,10363,484,36
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Senna,2364,0,3,3,4,252,11218,635,26
+LCK-2026-018,2026-02-01,LCK,Spring,26.02,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,2364,0,1,4,8,32,7790,156,72
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,1826,1,4,2,4,328,14600,606,41
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Wukong,1826,1,7,2,6,214,12782,480,56
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,1826,1,4,2,7,291,13995,776,43
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Aphelios,1826,1,8,1,5,334,17109,869,33
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,1826,1,1,2,13,49,10352,224,85
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,1826,0,3,5,3,240,11247,425,30
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,1826,0,2,5,7,142,10383,330,38
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,1826,0,2,3,4,230,10503,485,29
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,1826,0,3,3,5,244,12147,539,25
+LCK-2026-019,2026-02-02,LCK,Spring,26.02,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rell,1826,0,1,5,8,33,7368,155,69
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Renekton,2604,0,2,4,3,215,10833,463,27
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2604,0,4,5,5,143,10108,334,38
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Corki,2604,0,2,3,4,213,11785,579,34
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Aphelios,2604,0,4,3,3,251,12456,564,28
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2604,0,1,3,10,34,8011,161,64
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2604,1,4,2,4,317,15236,548,41
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Vi,2604,1,6,2,7,208,12749,404,48
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Akali,2604,1,4,1,6,302,14545,650,45
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Varus,2604,1,8,1,6,367,15215,852,33
+LCK-2026-020,2026-02-03,LCK,Spring,26.02,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Renata,2604,1,1,2,11,43,10324,203,97
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Renekton,2983,0,2,4,4,234,10068,457,33
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Wukong,2983,0,3,5,6,154,9960,309,38
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2983,0,3,2,4,236,11113,494,34
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Aphelios,2983,0,4,3,5,256,11381,579,26
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Nautilus,2983,0,1,4,10,33,7127,155,75
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2983,1,5,2,5,319,14287,562,38
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Viego,2983,1,4,2,9,193,14085,452,51
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Ahri,2983,1,4,1,5,325,16056,679,47
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Varus,2983,1,9,2,6,325,17221,753,33
+LCK-2026-021,2026-02-04,LCK,Spring,26.03,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Lulu,2983,1,1,3,13,44,9648,187,103
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2853,0,2,5,4,235,10121,449,27
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2853,0,3,4,6,148,9897,302,41
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2853,0,3,3,4,229,11142,533,29
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Kai'Sa,2853,0,3,3,4,249,11199,643,27
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2853,0,1,4,10,36,7207,166,76
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Renekton,2853,1,3,2,4,310,14734,576,38
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2853,1,5,2,7,193,12942,432,47
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2853,1,5,1,6,284,15325,663,40
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Kai'Sa,2853,1,8,2,7,343,15760,804,33
+LCK-2026-022,2026-02-05,LCK,Spring,26.03,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,2853,1,1,2,10,45,10032,210,97
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Renekton,2070,1,4,3,4,296,13688,541,43
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2070,1,7,2,8,217,13940,449,51
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2070,1,4,2,6,313,16042,771,48
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2070,1,9,1,5,337,15090,882,37
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2070,1,2,2,10,48,10516,194,99
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Gnar,2070,0,2,4,3,218,10078,421,27
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Maokai,2070,0,3,3,6,149,9466,351,35
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Akali,2070,0,2,2,5,209,11295,573,36
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Ezreal,2070,0,3,3,4,261,11029,565,27
+LCK-2026-023,2026-02-06,LCK,Spring,26.03,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Lulu,2070,0,1,3,9,32,7190,158,61
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Gnar,1806,1,4,2,5,333,14930,582,37
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,1806,1,7,2,9,209,13199,417,52
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,1806,1,7,1,6,315,13841,655,39
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Kai'Sa,1806,1,9,1,7,345,15443,849,32
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Thresh,1806,1,1,2,11,43,10554,206,87
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jax,1806,0,2,4,4,246,10390,453,26
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,1806,0,2,5,5,145,10426,327,37
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,1806,0,4,3,5,226,11269,538,30
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,1806,0,3,2,5,277,11011,563,29
+LCK-2026-024,2026-02-07,LCK,Spring,26.03,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,1806,0,1,5,8,33,8202,149,76
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2198,1,4,2,5,313,14399,556,42
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2198,1,7,2,8,206,13366,400,52
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2198,1,6,2,7,307,15861,746,47
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2198,1,6,2,6,361,16016,862,36
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2198,1,1,2,14,43,10558,215,96
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2198,0,2,4,3,214,10689,403,26
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Nidalee,2198,0,3,4,6,145,9437,332,35
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Ahri,2198,0,2,2,4,214,11425,478,35
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2198,0,4,2,3,262,11760,645,25
+LCK-2026-025,2026-02-08,LCK,Spring,26.03,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Leona,2198,0,1,4,7,34,7233,168,61
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Gnar,2517,1,5,3,4,312,13387,624,35
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Viego,2517,1,7,2,9,209,12908,465,53
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2517,1,4,1,5,299,14939,734,40
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Kai'Sa,2517,1,6,1,7,348,16701,850,40
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Nautilus,2517,1,2,2,12,44,9868,221,89
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,2517,0,2,5,4,213,11314,456,30
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Wukong,2517,0,3,4,6,146,10651,316,43
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,2517,0,3,3,4,225,10543,559,35
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Jinx,2517,0,4,3,4,254,12277,646,30
+LCK-2026-026,2026-02-09,LCK,Spring,26.03,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Lulu,2517,0,1,5,7,35,7863,166,61
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Blue,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Renekton,2632,1,4,2,5,290,14073,631,38
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Blue,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2632,1,4,2,9,208,13266,444,46
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Blue,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Corki,2632,1,6,2,7,323,15342,660,44
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Blue,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2632,1,7,1,6,344,16054,766,39
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Blue,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Nautilus,2632,1,1,2,12,45,9598,220,97
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Gragas,2632,0,2,4,3,224,10115,454,30
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2632,0,4,4,5,150,9407,317,35
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,LeBlanc,2632,0,3,3,4,240,11694,534,29
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2632,0,3,3,5,263,11583,606,29
+LCK-2026-027,2026-02-10,LCK,Spring,26.03,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Nautilus,2632,0,1,4,9,33,8209,158,75
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2995,1,3,2,5,290,14598,535,45
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Viego,2995,1,5,2,9,218,13537,476,47
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Sylas,2995,1,5,2,6,316,15339,656,47
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2995,1,8,2,5,332,15700,828,34
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Thresh,2995,1,1,3,12,47,10012,187,100
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,2995,0,2,3,3,242,10886,418,29
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,2995,0,3,4,5,154,9484,299,36
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Sylas,2995,0,2,3,5,214,10848,504,31
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Kai'Sa,2995,0,3,3,4,258,11458,568,28
+LCK-2026-028,2026-02-11,LCK,Spring,26.03,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rell,2995,0,1,4,10,32,7350,163,72
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2052,0,3,4,4,222,10119,443,30
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Viego,2052,0,2,5,7,147,10180,352,37
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Sylas,2052,0,3,3,5,235,11559,483,29
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Ezreal,2052,0,4,3,4,246,11420,631,26
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Thresh,2052,0,1,4,8,32,7136,160,66
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Aatrox,2052,1,3,2,4,314,13489,576,38
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Maokai,2052,1,6,2,9,201,13438,465,46
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2052,1,6,1,7,314,14674,674,49
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Varus,2052,1,6,1,5,360,15490,838,36
+LCK-2026-029,2026-02-12,LCK,Spring,26.03,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,2052,1,1,2,12,48,11122,223,84
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2435,0,2,3,3,241,10739,467,27
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2435,0,3,3,6,149,9717,327,40
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2435,0,4,3,4,209,11374,568,31
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Ezreal,2435,0,4,2,5,251,11702,545,28
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Lulu,2435,0,1,5,8,34,8102,159,65
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2435,1,4,3,5,324,13827,544,44
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Viego,2435,1,5,2,10,200,13378,410,50
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Corki,2435,1,6,2,5,311,15201,765,46
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2435,1,5,2,6,338,16901,845,38
+LCK-2026-030,2026-02-13,LCK,Spring,26.03,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2435,1,1,2,11,47,11044,206,92
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2294,1,4,2,5,291,13475,578,44
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2294,1,6,2,7,207,14549,399,49
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Ahri,2294,1,5,2,7,320,15024,752,39
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Varus,2294,1,7,1,7,362,14910,804,37
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Renata,2294,1,1,2,13,45,10180,227,81
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2294,0,2,3,4,242,11131,383,27
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Xin Zhao,2294,0,3,5,5,149,10409,302,38
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Sylas,2294,0,3,2,5,215,11677,486,31
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Jinx,2294,0,4,3,4,266,12446,552,25
+LCK-2026-031,2026-02-14,LCK,Spring,26.04,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Lulu,2294,0,1,5,10,33,7453,164,63
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2915,1,5,2,4,301,13719,528,36
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2915,1,7,2,8,218,14143,474,52
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2915,1,6,2,7,307,14607,734,39
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Ezreal,2915,1,5,1,6,345,15293,863,34
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Renata,2915,1,1,2,10,43,9655,220,87
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Aatrox,2915,0,3,5,4,235,11070,399,26
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Sejuani,2915,0,3,5,7,164,9787,305,40
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Sylas,2915,0,3,3,5,242,10388,490,33
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,2915,0,3,2,5,245,11062,560,24
+LCK-2026-032,2026-02-15,LCK,Spring,26.04,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Rakan,2915,0,1,4,9,35,7700,160,67
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2973,1,5,2,4,320,14670,529,44
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2973,1,6,3,8,208,14154,479,50
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2973,1,6,1,5,320,15449,684,49
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Ezreal,2973,1,8,1,6,325,15795,765,33
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Renata,2973,1,1,3,11,44,10750,222,101
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,2973,0,2,5,3,236,10212,466,33
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,2973,0,3,5,5,153,10163,344,33
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Sylas,2973,0,3,3,4,219,10686,554,29
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Varus,2973,0,3,3,5,240,12341,571,26
+LCK-2026-033,2026-02-16,LCK,Spring,26.04,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,2973,0,1,4,10,32,8071,148,61
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Jax,2726,1,5,2,4,329,14654,622,40
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Sejuani,2726,1,7,2,9,196,12821,400,52
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2726,1,5,2,7,283,15193,654,42
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Ezreal,2726,1,5,1,6,369,16359,777,35
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Lulu,2726,1,2,2,13,48,10617,207,86
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Jax,2726,0,2,4,4,239,10731,450,31
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2726,0,3,4,7,155,10202,317,40
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2726,0,3,3,4,223,10921,487,29
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2726,0,4,3,5,240,12386,577,30
+LCK-2026-034,2026-02-17,LCK,Spring,26.04,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Leona,2726,0,1,4,10,35,7364,156,65
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2359,1,5,3,4,301,14136,612,43
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2359,1,6,2,9,206,14411,415,58
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Ahri,2359,1,6,1,6,301,14936,686,47
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2359,1,6,2,5,334,16404,756,36
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Thresh,2359,1,1,2,9,48,10794,226,84
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,2359,0,3,5,3,245,11192,453,30
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,2359,0,2,4,7,149,10781,336,34
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Orianna,2359,0,3,3,5,211,10987,572,29
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Varus,2359,0,5,3,4,269,11499,619,30
+LCK-2026-035,2026-02-18,LCK,Spring,26.04,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,2359,0,1,4,8,32,7779,156,69
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Blue,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2067,1,5,2,5,307,13873,610,44
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Blue,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Viego,2067,1,5,2,9,206,13660,421,51
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Blue,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2067,1,5,2,7,288,15546,711,44
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Blue,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2067,1,7,1,5,368,16283,873,40
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Blue,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Thresh,2067,1,1,2,14,47,10219,201,90
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Gragas,2067,0,2,4,3,226,10284,449,27
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Sejuani,2067,0,2,4,5,162,9648,353,43
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Corki,2067,0,4,3,4,222,10358,558,31
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2067,0,3,2,4,252,12184,647,28
+LCK-2026-036,2026-02-19,LCK,Spring,26.04,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,2067,0,1,4,10,32,7615,139,60
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2838,0,3,4,4,242,9942,438,33
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Sejuani,2838,0,3,5,6,161,10139,315,38
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Sylas,2838,0,2,3,3,239,10823,515,31
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2838,0,3,3,4,256,11895,599,25
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2838,0,1,3,7,32,7199,160,73
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2838,1,4,2,5,295,14462,547,36
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,2838,1,6,2,9,194,13766,415,46
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,2838,1,7,1,6,303,13998,768,41
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Kai'Sa,2838,1,8,2,5,352,16718,769,35
+LCK-2026-037,2026-02-20,LCK,Spring,26.04,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2838,1,2,2,11,47,10512,200,89
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2938,0,2,3,4,224,9869,444,32
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2938,0,2,5,5,143,10681,351,38
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Sylas,2938,0,2,2,4,214,10870,531,35
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2938,0,3,2,5,257,11054,650,26
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2938,0,1,5,9,36,8025,157,70
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2938,1,3,2,4,321,13512,589,38
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Vi,2938,1,6,2,8,216,13341,405,58
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2938,1,6,2,6,287,15044,741,48
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Kai'Sa,2938,1,7,2,6,368,16661,873,39
+LCK-2026-038,2026-02-21,LCK,Spring,26.04,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,2938,1,1,2,10,49,9854,208,102
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2505,0,2,3,3,246,10575,391,30
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2505,0,2,5,6,156,10276,308,37
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Azir,2505,0,2,3,4,223,10794,505,29
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2505,0,4,3,4,261,11319,650,25
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2505,0,1,5,10,34,7627,146,70
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2505,1,4,2,4,298,13689,587,42
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Viego,2505,1,6,2,8,192,13573,444,46
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2505,1,5,1,5,304,15349,714,46
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Aphelios,2505,1,6,1,7,350,17180,876,36
+LCK-2026-039,2026-02-22,LCK,Spring,26.04,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Nautilus,2505,1,2,2,10,49,10504,195,98
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2657,1,4,2,4,306,13854,614,37
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2657,1,4,2,9,219,13054,467,53
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2657,1,7,1,5,308,14501,645,47
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Jinx,2657,1,7,2,7,341,16816,780,35
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2657,1,1,2,12,45,10986,214,83
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2657,0,3,4,4,229,10204,396,31
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2657,0,2,4,5,163,9759,345,40
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Sylas,2657,0,3,2,4,229,10713,500,33
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2657,0,4,2,3,270,11870,606,27
+LCK-2026-040,2026-02-23,LCK,Spring,26.04,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Thresh,2657,0,1,4,10,35,7713,161,60
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2854,1,4,2,5,309,13668,575,38
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Sejuani,2854,1,7,2,7,220,13293,462,55
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Azir,2854,1,7,2,6,289,14638,739,46
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2854,1,5,2,5,328,15178,780,39
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2854,1,2,3,12,48,9894,192,81
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Gnar,2854,0,3,5,3,238,11280,383,28
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Maokai,2854,0,3,4,6,163,10025,339,35
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Akali,2854,0,2,2,4,227,10283,496,30
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,2854,0,4,3,5,258,12273,573,30
+LCK-2026-041,2026-02-24,LCK,Spring,26.05,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Rakan,2854,0,1,4,9,36,7399,164,69
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2923,1,3,3,5,316,14513,617,35
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2923,1,6,2,8,198,13043,423,54
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2923,1,4,1,6,322,15459,685,40
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Kai'Sa,2923,1,6,1,5,338,16216,782,41
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2923,1,2,2,11,46,11031,192,91
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,2923,0,3,5,3,229,10658,395,32
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Viego,2923,0,2,4,6,163,9414,319,40
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Akali,2923,0,3,3,4,239,11266,513,36
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,2923,0,3,3,4,262,11528,636,26
+LCK-2026-042,2026-02-25,LCK,Spring,26.05,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,2923,0,1,5,8,34,7264,154,73
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2154,1,3,2,4,320,13327,590,40
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2154,1,5,2,7,200,13929,447,56
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Azir,2154,1,4,1,5,314,15766,760,41
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Jinx,2154,1,9,2,7,337,15833,781,32
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,2154,1,2,2,9,43,10771,201,93
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2154,0,2,3,3,223,10976,463,33
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2154,0,2,4,6,145,10501,327,40
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2154,0,3,3,4,239,11660,546,29
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2154,0,4,2,4,259,12150,642,30
+LCK-2026-043,2026-02-26,LCK,Spring,26.05,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Thresh,2154,0,1,4,9,34,7178,168,60
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2342,1,4,2,4,325,14200,629,40
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Xin Zhao,2342,1,6,3,7,194,12829,452,54
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2342,1,5,2,5,326,15717,681,43
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2342,1,7,1,5,352,16272,801,39
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Lulu,2342,1,1,2,12,49,10981,202,99
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2342,0,2,5,3,232,9969,461,27
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,2342,0,4,5,6,162,10405,304,35
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Orianna,2342,0,3,3,4,236,11393,525,34
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Varus,2342,0,3,3,4,266,12593,547,29
+LCK-2026-044,2026-02-27,LCK,Spring,26.05,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Rakan,2342,0,1,5,9,32,7697,142,72
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Blue,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2494,1,4,3,4,299,14607,584,42
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Blue,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Sejuani,2494,1,5,2,8,204,14558,443,48
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Blue,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2494,1,5,1,6,327,15812,769,39
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Blue,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Kai'Sa,2494,1,7,1,6,335,16295,792,34
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Blue,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Lulu,2494,1,1,2,9,49,9859,213,85
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,2494,0,2,4,4,228,10616,392,30
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2494,0,2,5,7,164,9403,337,43
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Ahri,2494,0,3,3,4,240,10519,505,29
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2494,0,4,2,5,274,11562,652,26
+LCK-2026-045,2026-02-28,LCK,Spring,26.05,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,2494,0,1,4,8,35,7787,156,76
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,2368,0,2,5,4,221,10942,453,29
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,2368,0,3,5,6,146,10281,320,34
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Sylas,2368,0,3,2,4,232,11161,519,29
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,2368,0,4,2,4,251,11288,555,28
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2368,0,1,4,9,34,7765,167,62
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2368,1,4,2,4,306,13766,591,41
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,2368,1,7,2,7,196,14146,461,54
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2368,1,7,1,7,283,15199,773,44
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Kai'Sa,2368,1,7,1,5,377,16924,735,35
+LCK-2026-046,2026-03-01,LCK,Spring,26.05,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2368,1,1,2,10,49,10306,207,89
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Gnar,2398,1,4,2,4,314,14863,582,45
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Maokai,2398,1,5,2,7,199,12620,412,57
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,2398,1,4,1,6,294,15797,686,41
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,2398,1,6,2,6,332,15647,850,41
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Lulu,2398,1,1,2,12,44,9949,192,96
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Jax,2398,0,2,4,3,225,11270,412,26
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Vi,2398,0,3,4,6,153,9515,337,41
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2398,0,3,3,4,223,11352,502,29
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Kai'Sa,2398,0,4,2,3,269,11255,636,29
+LCK-2026-047,2026-03-02,LCK,Spring,26.05,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Renata,2398,0,1,4,8,35,8094,167,71
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,2710,0,2,4,3,235,10349,398,30
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,2710,0,3,5,6,142,9408,319,36
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,2710,0,3,3,4,227,11730,528,35
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Ezreal,2710,0,4,3,5,273,12053,561,25
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2710,0,1,3,8,34,7660,157,64
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2710,1,4,2,4,308,13841,616,44
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2710,1,6,2,7,198,13357,407,58
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Corki,2710,1,6,1,5,293,14321,657,42
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2710,1,8,1,5,364,15304,792,33
+LCK-2026-048,2026-03-03,LCK,Spring,26.05,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Thresh,2710,1,1,2,11,46,10773,191,95
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Gnar,2690,0,2,5,4,225,10146,457,31
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,2690,0,3,4,5,164,10307,350,39
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Sylas,2690,0,4,2,4,241,10698,543,36
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,2690,0,5,3,4,273,11868,595,29
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2690,0,1,5,8,35,7329,141,63
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Jax,2690,1,5,2,5,326,14162,535,41
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Viego,2690,1,6,2,9,202,14056,403,48
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2690,1,7,2,6,294,15656,751,46
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2690,1,7,2,6,357,15728,739,33
+LCK-2026-049,2026-03-04,LCK,Spring,26.05,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Renata,2690,1,2,2,9,49,11093,207,102
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,2891,1,3,2,5,302,15237,592,41
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Sejuani,2891,1,6,2,7,204,13461,455,47
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,2891,1,4,2,6,301,14353,717,44
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,2891,1,9,1,6,352,17261,734,41
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Rakan,2891,1,2,2,11,44,9632,218,98
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2891,0,2,3,4,217,10258,422,26
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Sejuani,2891,0,4,3,5,163,9566,292,37
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Azir,2891,0,3,3,4,213,11638,568,36
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,2891,0,3,3,5,276,11734,629,30
+LCK-2026-050,2026-03-05,LCK,Spring,26.05,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,2891,0,1,5,9,32,7990,138,64
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,1978,1,5,2,5,321,14597,543,40
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,1978,1,7,2,7,201,14514,423,48
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,1978,1,5,1,7,308,15767,755,47
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,1978,1,5,1,6,370,15582,729,40
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Lulu,1978,1,1,2,12,44,10486,214,99
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jax,1978,0,2,5,3,216,11085,414,29
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,1978,0,3,4,6,151,9656,300,43
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,1978,0,2,3,4,215,10588,552,30
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,1978,0,3,3,5,262,12583,614,27
+LCK-2026-051,2026-03-06,LCK,Spring,26.06,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,1978,0,1,4,8,35,8077,152,65
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,2434,0,2,4,4,228,10268,426,29
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Sejuani,2434,0,2,4,5,161,10538,334,41
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,2434,0,3,2,4,228,10661,509,35
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,2434,0,4,3,4,271,12677,632,28
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2434,0,1,4,7,34,7403,160,76
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2434,1,5,3,4,308,14325,545,44
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Nidalee,2434,1,6,2,7,222,13499,476,54
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2434,1,6,1,5,303,13929,669,49
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Xayah,2434,1,7,2,7,339,16750,836,41
+LCK-2026-052,2026-03-07,LCK,Spring,26.06,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,2434,1,1,2,11,45,10245,192,93
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Gnar,2386,1,5,2,5,305,14866,619,44
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Maokai,2386,1,7,2,8,207,12651,468,53
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Sylas,2386,1,5,1,6,297,15620,738,40
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,2386,1,6,1,6,345,15576,838,34
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2386,1,1,2,11,49,9963,219,92
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2386,0,2,3,4,229,10206,430,28
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,2386,0,3,4,5,158,10195,346,34
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,2386,0,3,3,5,233,11327,522,35
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Jinx,2386,0,3,3,4,244,11836,639,27
+LCK-2026-053,2026-03-08,LCK,Spring,26.06,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,2386,0,1,3,9,33,8093,138,63
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Blue,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Aatrox,2953,1,5,2,4,329,13994,556,44
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Blue,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,2953,1,6,2,9,209,12563,399,46
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Blue,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Sylas,2953,1,4,2,6,309,15052,763,42
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Blue,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,2953,1,9,1,6,371,17026,739,35
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Blue,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,2953,1,2,2,13,49,10344,206,92
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Jax,2953,0,2,4,4,234,10836,439,27
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2953,0,2,4,7,152,9495,348,43
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Ahri,2953,0,3,3,5,240,10647,504,36
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Ezreal,2953,0,4,2,5,245,12332,543,30
+LCK-2026-054,2026-03-09,LCK,Spring,26.06,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,2953,0,1,5,8,32,7557,159,66
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,2800,0,3,5,3,229,10149,403,27
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2800,0,2,4,6,152,10185,337,43
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Akali,2800,0,3,2,4,234,10741,540,31
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,2800,0,3,3,4,250,12602,561,29
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2800,0,1,5,7,33,7400,152,68
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Renekton,2800,1,5,2,5,300,13619,519,43
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,2800,1,4,2,7,218,13603,402,52
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2800,1,6,2,7,306,14896,675,45
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Aphelios,2800,1,6,1,6,326,16916,839,37
+LCK-2026-055,2026-03-10,LCK,Spring,26.06,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rakan,2800,1,1,2,13,49,9605,223,94
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jax,2476,0,2,5,3,231,9861,401,30
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,2476,0,3,4,6,157,10744,340,39
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,2476,0,2,3,4,231,11562,540,35
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,2476,0,4,3,3,263,11738,584,24
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2476,0,1,5,8,36,7247,157,76
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Aatrox,2476,1,3,2,4,288,14195,523,35
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Sejuani,2476,1,5,2,8,193,12811,421,47
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Taliyah,2476,1,7,2,5,305,14607,679,49
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,2476,1,6,2,6,376,16066,861,33
+LCK-2026-056,2026-03-11,LCK,Spring,26.06,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,2476,1,2,2,12,45,10074,215,92
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jayce,2258,0,2,4,3,232,9864,440,29
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,2258,0,3,4,7,142,9418,332,42
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Sylas,2258,0,2,2,5,232,11510,484,29
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,2258,0,4,3,5,243,11382,642,26
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2258,0,1,5,10,33,7865,149,72
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Renekton,2258,1,5,2,4,328,14971,535,41
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Viego,2258,1,5,2,7,198,13615,416,46
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Azir,2258,1,6,1,5,313,14064,745,42
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Aphelios,2258,1,9,1,5,336,15405,879,32
+LCK-2026-057,2026-03-12,LCK,Spring,26.06,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2258,1,1,2,13,43,10300,197,103
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jax,2212,1,5,2,4,331,13497,562,44
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,2212,1,4,2,9,222,13043,427,48
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Akali,2212,1,6,1,7,314,14210,750,40
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Varus,2212,1,6,1,6,347,16408,847,39
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Nautilus,2212,1,1,2,12,44,9657,188,93
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2212,0,2,5,4,232,10410,458,30
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Viego,2212,0,2,4,7,145,9812,345,34
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Sylas,2212,0,3,2,4,223,11148,476,35
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2212,0,4,2,5,251,12296,652,25
+LCK-2026-058,2026-03-13,LCK,Spring,26.06,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Lulu,2212,0,1,4,10,35,7937,146,66
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,2299,0,2,4,4,231,10351,395,27
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2299,0,4,5,7,152,10567,339,37
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,2299,0,4,2,5,227,10265,503,29
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,2299,0,4,2,4,277,12362,552,26
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Nautilus,2299,0,1,4,10,35,7901,161,75
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Jax,2299,1,4,2,5,333,14878,599,45
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2299,1,6,3,9,197,14340,413,46
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2299,1,7,1,6,305,13931,721,48
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Jinx,2299,1,6,2,6,357,16014,884,40
+LCK-2026-059,2026-03-14,LCK,Spring,26.06,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Lulu,2299,1,2,2,14,43,10643,198,87
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,1801,0,2,4,4,231,11113,451,33
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Viego,1801,0,2,5,7,145,9615,297,36
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Sylas,1801,0,3,2,5,235,10573,527,30
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,1801,0,3,3,4,265,12697,544,30
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Nautilus,1801,0,1,4,9,33,7844,155,75
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,1801,1,5,2,5,326,13469,609,38
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,1801,1,4,2,9,197,12990,447,51
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Yone,1801,1,6,1,6,322,14438,705,44
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Ezreal,1801,1,6,1,5,328,16699,846,38
+LCK-2026-060,2026-03-15,LCK,Spring,26.06,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Nami,1801,1,1,2,10,48,9695,218,103
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jayce,2506,0,2,5,3,215,10094,393,28
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2506,0,3,3,5,160,9408,320,36
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,2506,0,3,3,4,225,10846,496,34
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Varus,2506,0,4,3,4,277,11232,622,25
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2506,0,1,5,9,32,8106,147,60
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Jax,2506,1,5,2,5,324,15018,544,36
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Lee Sin,2506,1,6,2,7,215,14191,458,55
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Sylas,2506,1,6,1,5,327,13891,680,44
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Jinx,2506,1,7,2,6,352,17071,830,37
+LCK-2026-061,2026-03-16,LCK,Spring,26.07,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Thresh,2506,1,2,2,10,43,11012,218,83
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jayce,2142,1,3,3,4,296,14486,580,42
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Wukong,2142,1,4,2,10,204,13306,424,50
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Sylas,2142,1,4,1,7,314,15423,719,40
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,2142,1,9,2,7,370,15601,754,37
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2142,1,1,2,10,46,10188,212,96
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2142,0,2,5,4,222,9912,400,30
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Wukong,2142,0,2,5,6,145,10165,351,37
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,2142,0,3,2,5,239,11012,570,33
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,2142,0,4,3,5,249,12733,558,30
+LCK-2026-062,2026-03-17,LCK,Spring,26.07,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Rakan,2142,0,1,5,10,36,7469,139,73
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Blue,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,1923,1,5,2,5,326,14123,534,42
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Blue,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Viego,1923,1,7,3,9,201,13504,399,49
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Blue,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Akali,1923,1,6,1,7,308,14448,740,42
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Blue,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,1923,1,7,1,6,368,16401,786,37
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Blue,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,1923,1,2,2,12,44,10949,201,103
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,1923,0,2,3,3,222,11060,417,27
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,1923,0,2,5,6,149,10526,304,39
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Ahri,1923,0,3,3,5,226,10239,536,29
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Ezreal,1923,0,3,3,5,259,11818,650,27
+LCK-2026-063,2026-03-18,LCK,Spring,26.07,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,1923,0,1,4,10,35,8054,159,66
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2608,0,2,3,3,218,10125,384,27
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2608,0,3,5,6,156,9961,312,41
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2608,0,2,3,4,228,10806,519,29
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2608,0,4,3,4,240,11260,608,31
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Leona,2608,0,1,4,7,36,7397,167,73
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,K'Sante,2608,1,4,2,5,327,14676,542,44
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,2608,1,6,2,7,208,13810,423,57
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2608,1,5,1,5,321,13875,717,45
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Kai'Sa,2608,1,7,2,6,348,15141,795,33
+LCK-2026-064,2026-03-19,LCK,Spring,26.07,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rell,2608,1,2,2,13,43,10447,196,103
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Jax,2619,0,2,3,3,246,10206,404,31
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Lee Sin,2619,0,3,4,6,159,10544,331,43
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Ahri,2619,0,2,3,4,236,10696,552,36
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Xayah,2619,0,4,3,4,253,11711,550,24
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Thresh,2619,0,1,4,8,35,7274,148,67
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,2619,1,5,2,5,298,13808,581,41
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Sejuani,2619,1,6,2,8,206,13695,431,57
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Akali,2619,1,5,1,6,283,15100,675,43
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Kai'Sa,2619,1,8,1,6,327,15428,774,39
+LCK-2026-065,2026-03-20,LCK,Spring,26.07,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Renata,2619,1,1,2,10,47,10594,191,85
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2820,0,2,4,4,231,11120,418,32
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2820,0,3,4,5,154,9304,311,39
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Ahri,2820,0,2,3,4,230,10287,555,28
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Xayah,2820,0,3,2,5,271,12601,641,29
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Leona,2820,0,1,5,8,33,7505,147,69
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,2820,1,4,2,4,313,13559,626,39
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Viego,2820,1,5,2,9,217,13798,474,52
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2820,1,7,2,6,321,15629,702,48
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Kai'Sa,2820,1,5,2,5,344,15176,860,36
+LCK-2026-066,2026-03-21,LCK,Spring,26.07,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2820,1,2,3,12,47,9660,221,95
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Fiora,2784,0,2,5,4,214,9998,403,30
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Lee Sin,2784,0,3,4,5,163,10023,315,35
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Sylas,2784,0,4,2,5,223,10530,484,35
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2784,0,3,3,5,244,11879,619,29
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,2784,0,1,3,9,36,7844,166,62
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Aatrox,2784,1,5,2,5,302,14625,614,41
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Sejuani,2784,1,5,2,7,198,14303,450,46
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2784,1,6,2,7,318,15591,686,45
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Jinx,2784,1,8,2,6,373,15528,833,36
+LCK-2026-067,2026-03-22,LCK,Spring,26.07,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Thresh,2784,1,1,2,12,45,10758,223,81
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Jax,2928,0,2,3,3,213,10435,410,29
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Nidalee,2928,0,2,5,6,152,10436,310,34
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Sylas,2928,0,2,3,4,232,11828,532,29
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Xayah,2928,0,2,3,5,243,11570,617,30
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Thresh,2928,0,1,5,7,35,7424,166,69
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2928,1,3,2,5,318,14058,534,42
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,2928,1,6,2,7,213,12896,410,46
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Corki,2928,1,5,2,7,306,15418,679,41
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Kai'Sa,2928,1,6,2,6,370,15032,858,35
+LCK-2026-068,2026-03-23,LCK,Spring,26.07,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,2928,1,2,2,10,47,10673,193,94
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Fiora,1954,1,3,2,5,306,13920,611,37
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Nidalee,1954,1,6,2,9,201,14230,398,52
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,1954,1,4,2,5,300,14849,667,42
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Jinx,1954,1,9,1,7,327,16735,811,39
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,1954,1,1,2,11,46,10679,196,86
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,1954,0,2,5,3,220,10437,467,27
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,1954,0,2,4,6,151,10040,348,40
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Sylas,1954,0,2,3,4,234,10482,498,32
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,1954,0,3,3,5,255,11244,536,30
+LCK-2026-069,2026-03-24,LCK,Spring,26.07,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Lulu,1954,0,1,4,8,36,7349,168,69
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Jax,2784,1,3,2,5,320,13421,622,43
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2784,1,6,2,8,201,14295,459,49
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2784,1,4,1,6,325,14494,713,47
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Xayah,2784,1,8,1,6,332,17228,765,34
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,2784,1,1,2,12,48,10006,217,92
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jayce,2784,0,2,5,3,242,10373,442,31
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2784,0,3,4,5,144,9624,355,40
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Sylas,2784,0,4,3,5,219,10590,475,36
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,2784,0,3,3,5,257,11874,553,25
+LCK-2026-070,2026-03-25,LCK,Spring,26.07,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Rakan,2784,0,1,4,9,33,7241,161,61
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,1850,0,3,4,3,226,11351,444,30
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Lee Sin,1850,0,3,3,6,143,10182,291,40
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,1850,0,2,3,5,241,11525,532,33
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,1850,0,3,3,3,265,11232,606,25
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,1850,0,1,4,8,34,7370,148,66
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,1850,1,5,2,5,304,14735,570,40
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Viego,1850,1,4,2,7,193,12609,424,55
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,1850,1,5,1,5,292,16052,732,41
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,1850,1,8,2,6,346,15185,857,37
+LCK-2026-071,2026-03-26,LCK,Spring,26.08,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,1850,1,1,2,10,43,10972,197,103
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Blue,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Fiora,2534,1,5,2,5,331,13748,580,42
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Blue,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Nidalee,2534,1,6,2,9,206,13895,410,55
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Blue,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Ahri,2534,1,5,1,5,299,14467,719,43
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Blue,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Jinx,2534,1,5,1,5,369,15169,866,36
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Blue,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,2534,1,1,2,12,46,11034,204,103
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,2534,0,3,5,3,246,10456,422,31
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,2534,0,3,4,6,156,10195,327,34
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,LeBlanc,2534,0,3,3,4,234,11242,479,32
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Senna,2534,0,2,3,5,263,11400,609,29
+LCK-2026-072,2026-03-27,LCK,Spring,26.08,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,2534,0,1,5,7,32,7679,165,67
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2415,0,3,5,3,213,10738,415,32
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Viego,2415,0,3,5,5,155,9319,355,42
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,2415,0,3,2,5,210,11184,548,35
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,2415,0,3,3,5,261,11630,569,26
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Rakan,2415,0,1,5,9,35,7647,165,63
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2415,1,4,3,4,321,14040,522,42
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Vi,2415,1,6,2,8,197,13300,464,58
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Orianna,2415,1,5,2,6,301,15116,756,41
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Jinx,2415,1,7,1,5,368,15553,779,37
+LCK-2026-073,2026-03-28,LCK,Spring,26.08,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Rell,2415,1,1,2,12,44,10415,210,84
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,1885,0,2,5,3,238,11039,405,32
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Viego,1885,0,3,4,6,149,9624,342,43
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,1885,0,2,2,4,212,11627,479,32
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,1885,0,3,2,4,247,12140,597,28
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Rakan,1885,0,1,4,7,34,8160,168,73
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Gnar,1885,1,4,2,4,329,13651,546,38
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Vi,1885,1,4,3,9,219,14019,468,58
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Akali,1885,1,6,1,7,323,14152,682,44
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Jhin,1885,1,8,2,5,338,16382,847,41
+LCK-2026-074,2026-03-29,LCK,Spring,26.08,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Nautilus,1885,1,1,2,11,45,10517,198,83
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,1868,0,2,4,4,231,10543,444,30
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,1868,0,3,4,5,163,10740,323,38
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,1868,0,3,3,4,213,11266,498,35
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,1868,0,3,3,5,250,11859,593,29
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Rakan,1868,0,1,5,8,35,7899,165,67
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Jax,1868,1,3,2,4,312,13534,632,36
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Viego,1868,1,6,2,7,193,12579,441,53
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Azir,1868,1,5,2,7,326,14490,705,40
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,1868,1,7,2,6,344,15254,804,38
+LCK-2026-075,2026-03-30,LCK,Spring,26.08,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Thresh,1868,1,1,2,10,47,10061,190,99
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,2346,0,3,5,3,234,11144,428,29
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Wukong,2346,0,3,3,7,160,10239,331,39
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,2346,0,3,2,4,212,11322,549,33
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,2346,0,3,3,4,276,11096,583,26
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,2346,0,1,4,8,33,7450,143,71
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2346,1,4,2,5,296,15397,529,43
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2346,1,6,3,8,205,13706,436,46
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Ahri,2346,1,6,1,5,309,14354,763,42
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Varus,2346,1,8,1,6,346,15096,884,33
+LCK-2026-076,2026-03-31,LCK,Spring,26.08,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Lulu,2346,1,1,2,12,46,10389,217,88
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Ornn,2257,1,3,2,4,292,14620,531,41
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Diana,2257,1,7,2,10,208,13957,446,49
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Akali,2257,1,5,1,5,315,14180,729,45
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,2257,1,5,1,7,377,16920,758,40
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,2257,1,1,2,12,43,10927,194,94
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Gnar,2257,0,2,5,3,224,10168,434,30
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Xin Zhao,2257,0,4,5,6,157,10689,313,34
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Sylas,2257,0,3,2,5,216,10337,517,32
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Jinx,2257,0,4,3,4,270,11051,578,25
+LCK-2026-077,2026-04-01,LCK,Spring,26.08,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Nautilus,2257,0,1,4,7,32,7919,141,68
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2487,0,2,5,4,242,10856,428,32
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Wukong,2487,0,4,5,7,158,10568,323,41
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,2487,0,4,3,5,232,10958,573,36
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Varus,2487,0,4,3,5,252,11127,541,26
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Lulu,2487,0,1,3,9,32,8077,148,73
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Camille,2487,1,5,2,5,293,15194,570,39
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Sejuani,2487,1,5,3,10,222,13004,475,52
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Akali,2487,1,5,2,6,305,14353,693,40
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Lucian,2487,1,8,1,6,368,16285,799,40
+LCK-2026-078,2026-04-02,LCK,Spring,26.08,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Rakan,2487,1,2,3,12,46,10804,216,95
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2443,1,5,2,4,297,15294,574,40
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Wukong,2443,1,5,2,8,196,12584,405,49
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,2443,1,5,1,5,305,14934,779,41
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,2443,1,5,2,6,357,17122,876,35
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Lulu,2443,1,1,3,10,44,9649,201,90
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Gnar,2443,0,3,5,3,218,10442,444,30
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2443,0,3,4,6,145,10699,355,42
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Orianna,2443,0,3,3,4,219,10701,573,35
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Aphelios,2443,0,4,3,5,275,12722,615,26
+LCK-2026-079,2026-04-03,LCK,Spring,26.08,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,2443,0,1,5,9,35,7527,150,65
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Gnar,2214,1,5,2,5,310,14637,561,38
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Viego,2214,1,5,2,7,221,13428,462,53
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,2214,1,5,2,5,301,15538,681,45
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Jinx,2214,1,6,1,7,365,15792,815,37
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Nautilus,2214,1,2,2,12,47,10279,190,97
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Fiora,2214,0,3,3,3,241,10231,391,28
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Viego,2214,0,3,5,5,151,10014,341,37
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Azir,2214,0,3,2,5,223,11272,484,33
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Xayah,2214,0,3,2,5,263,11071,597,29
+LCK-2026-080,2026-04-04,LCK,Spring,26.08,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Leona,2214,0,1,4,8,32,7383,147,66
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Blue,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,1881,1,4,2,5,289,13848,623,36
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Blue,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Viego,1881,1,7,2,7,194,12915,436,57
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Blue,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Sylas,1881,1,6,1,6,296,15130,732,45
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Blue,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Zeri,1881,1,9,1,6,355,16165,867,33
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Blue,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Lulu,1881,1,1,2,9,49,10874,191,103
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Red,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Jax,1881,0,2,5,3,245,10077,453,32
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Red,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Sejuani,1881,0,3,3,7,150,9937,334,39
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Red,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,LeBlanc,1881,0,3,3,4,223,11318,481,29
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Red,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Senna,1881,0,4,3,4,268,11619,640,29
+LCK-2026-081,2026-04-05,LCK,Spring,26.09,Red,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,1881,0,1,5,7,32,7175,149,75
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Gragas,2084,0,2,4,3,221,10825,458,28
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2084,0,3,4,6,162,9289,335,39
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,LeBlanc,2084,0,3,2,5,219,11315,501,29
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2084,0,5,2,5,277,11627,654,29
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,2084,0,1,3,8,33,7482,161,61
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Red,top,Kiin,oe:player:geng-kiin,Gen.G,oe:team:geng,Gnar,2084,1,3,2,5,320,14463,570,36
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Red,jng,Canyon,oe:player:geng-canyon,Gen.G,oe:team:geng,Sejuani,2084,1,5,2,9,204,12679,453,49
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Red,mid,Chovy,oe:player:geng-chovy,Gen.G,oe:team:geng,Azir,2084,1,6,1,6,284,14208,707,39
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Red,bot,Ruler,oe:player:geng-ruler,Gen.G,oe:team:geng,Kai'Sa,2084,1,6,1,6,358,16929,768,39
+LCK-2026-082,2026-04-06,LCK,Spring,26.09,Red,sup,Duro,oe:player:geng-duro,Gen.G,oe:team:geng,Nautilus,2084,1,2,2,10,45,9834,218,99
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Jax,2335,1,4,2,4,290,14009,562,41
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2335,1,6,2,7,204,14483,398,53
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Corki,2335,1,7,1,7,293,15664,649,45
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2335,1,6,1,7,360,15728,804,35
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,2335,1,1,3,11,43,9593,196,96
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Red,top,Doran,oe:player:hle-doran,Hanwha Life Esports,oe:team:hle,Jax,2335,0,2,4,4,214,10512,465,32
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Red,jng,Peanut,oe:player:hle-peanut,Hanwha Life Esports,oe:team:hle,Sejuani,2335,0,2,4,6,154,10755,309,40
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Red,mid,Zeka,oe:player:hle-zeka,Hanwha Life Esports,oe:team:hle,Azir,2335,0,2,3,4,221,10968,529,33
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Red,bot,Viper,oe:player:hle-viper,Hanwha Life Esports,oe:team:hle,Varus,2335,0,4,2,4,255,12238,569,30
+LCK-2026-083,2026-04-07,LCK,Spring,26.09,Red,sup,Delight,oe:player:hle-delight,Hanwha Life Esports,oe:team:hle,Renata,2335,0,0,4,8,35,7259,157,76
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Jax,2820,0,2,4,3,226,10108,421,29
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2820,0,3,4,5,154,9542,340,40
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Corki,2820,0,2,3,5,226,11341,564,30
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Senna,2820,0,4,3,4,264,11550,574,27
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,2820,0,1,3,7,35,7227,160,69
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Red,top,Zeus,oe:player:t1-zeus,T1,oe:team:t1,Renekton,2820,1,4,2,5,293,14872,530,41
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Red,jng,Oner,oe:player:t1-oner,T1,oe:team:t1,Vi,2820,1,6,2,7,194,13649,421,55
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Red,mid,Faker,oe:player:t1-faker,T1,oe:team:t1,Orianna,2820,1,6,1,6,300,14947,682,41
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Red,bot,Gumayusi,oe:player:t1-gumayusi,T1,oe:team:t1,Jinx,2820,1,6,1,6,341,17100,788,40
+LCK-2026-084,2026-04-08,LCK,Spring,26.09,Red,sup,Keria,oe:player:t1-keria,T1,oe:team:t1,Rakan,2820,1,1,2,12,47,10973,189,101
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Jax,2279,0,2,4,4,222,9959,455,27
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,2279,0,2,4,6,147,10377,308,43
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Corki,2279,0,3,3,4,228,11322,530,33
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2279,0,4,3,4,261,12379,599,24
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Lulu,2279,0,1,4,10,33,8000,165,72
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Red,top,Siwoo,oe:player:dk-siwoo,Dplus KIA,oe:team:dk,Camille,2279,1,3,2,4,317,13430,544,41
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Red,jng,Lucid,oe:player:dk-lucid,Dplus KIA,oe:team:dk,Lee Sin,2279,1,5,2,8,202,14529,435,53
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Red,mid,Showmaker,oe:player:dk-showmaker,Dplus KIA,oe:team:dk,Azir,2279,1,6,1,5,310,14617,712,39
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Red,bot,Aiming,oe:player:dk-aiming,Dplus KIA,oe:team:dk,Ezreal,2279,1,8,1,6,336,15415,740,34
+LCK-2026-085,2026-04-09,LCK,Spring,26.09,Red,sup,Kellin,oe:player:dk-kellin,Dplus KIA,oe:team:dk,Renata,2279,1,1,2,12,49,10711,204,86
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Gragas,1883,0,3,3,3,229,10294,462,29
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,1883,0,3,5,6,142,9432,293,34
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Ahri,1883,0,2,2,4,227,11098,474,30
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Ezreal,1883,0,4,3,5,241,11998,609,27
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Nautilus,1883,0,1,4,10,33,7431,152,64
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Red,top,PerfecT,oe:player:kt-perfect,KT Rolster,oe:team:kt,Renekton,1883,1,5,3,5,288,15223,628,42
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Red,jng,Cuzz,oe:player:kt-cuzz,KT Rolster,oe:team:kt,Maokai,1883,1,6,3,9,217,13277,468,52
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Red,mid,Bdd,oe:player:kt-bdd,KT Rolster,oe:team:kt,Azir,1883,1,6,1,7,292,14016,778,42
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Red,bot,Deft,oe:player:kt-deft,KT Rolster,oe:team:kt,Ezreal,1883,1,5,2,5,326,16289,747,38
+LCK-2026-086,2026-04-10,LCK,Spring,26.09,Red,sup,Peter,oe:player:kt-peter,KT Rolster,oe:team:kt,Braum,1883,1,1,2,12,45,9974,211,94
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Jax,2011,0,2,4,3,224,10235,428,29
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,2011,0,3,5,6,155,10580,306,40
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Corki,2011,0,3,3,5,214,10937,530,34
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Varus,2011,0,4,2,3,241,11916,617,28
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Nautilus,2011,0,1,5,9,36,7714,150,73
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Red,top,DuDu,oe:player:kdf-dudu,Kwangdong Freecs,oe:team:kdf,Aatrox,2011,1,4,2,5,328,13577,616,37
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Red,jng,YoungJae,oe:player:kdf-youngjae,Kwangdong Freecs,oe:team:kdf,Vi,2011,1,7,2,7,199,12951,395,46
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Red,mid,BuLLDoG,oe:player:kdf-bulldog,Kwangdong Freecs,oe:team:kdf,Akali,2011,1,4,1,7,306,15078,667,42
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Red,bot,Taeyoon,oe:player:kdf-taeyoon,Kwangdong Freecs,oe:team:kdf,Varus,2011,1,7,1,6,346,15906,734,33
+LCK-2026-087,2026-04-11,LCK,Spring,26.09,Red,sup,Jun,oe:player:kdf-jun,Kwangdong Freecs,oe:team:kdf,Lulu,2011,1,2,2,13,43,10454,212,90
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,2872,0,2,5,4,244,9971,424,33
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,2872,0,3,5,7,157,10645,323,39
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,Ahri,2872,0,3,2,4,231,11216,526,29
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Ezreal,2872,0,3,2,5,241,12075,630,28
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,2872,0,1,5,7,36,8161,163,67
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Red,top,Rascal,oe:player:drx-rascal,DRX,oe:team:drx,Jax,2872,1,3,2,5,303,15263,548,37
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Red,jng,Sponge,oe:player:drx-sponge,DRX,oe:team:drx,Sejuani,2872,1,4,2,7,212,14373,428,46
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Red,mid,Kyeahoo,oe:player:drx-kyeahoo,DRX,oe:team:drx,Akali,2872,1,4,1,5,326,14369,711,44
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Red,bot,DeokDam,oe:player:drx-deokdam,DRX,oe:team:drx,Jhin,2872,1,8,2,5,361,17067,761,41
+LCK-2026-088,2026-04-12,LCK,Spring,26.09,Red,sup,BeryL,oe:player:drx-beryl,DRX,oe:team:drx,Bard,2872,1,1,2,12,43,11014,224,84
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,2708,0,3,3,4,241,10867,427,33
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Poppy,2708,0,3,4,5,156,9944,311,40
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,LeBlanc,2708,0,2,3,5,215,10853,569,36
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Senna,2708,0,3,3,4,273,12353,580,26
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Nautilus,2708,0,1,5,8,32,7217,160,75
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Red,top,Rich,oe:player:dnf-rich,DN FREECS,oe:team:dnf,Camille,2708,1,4,2,5,288,14261,519,36
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Red,jng,Willer,oe:player:dnf-willer,DN FREECS,oe:team:dnf,Lee Sin,2708,1,7,2,7,217,14159,430,54
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Red,mid,FATE,oe:player:dnf-fate,DN FREECS,oe:team:dnf,Ahri,2708,1,7,1,6,326,14336,694,40
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Red,bot,Teddy,oe:player:dnf-teddy,DN FREECS,oe:team:dnf,Varus,2708,1,6,1,6,364,15918,741,39
+LCK-2026-089,2026-04-13,LCK,Spring,26.09,Red,sup,Pleata,oe:player:dnf-pleata,DN FREECS,oe:team:dnf,Nautilus,2708,1,2,2,10,47,9726,223,94
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Blue,top,DnDn,oe:player:ns-dndn,Nongshim RedForce,oe:team:ns,Aatrox,2532,0,2,4,3,225,10053,397,33
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Blue,jng,Sylvie,oe:player:ns-sylvie,Nongshim RedForce,oe:team:ns,Maokai,2532,0,2,4,6,164,10533,308,39
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Blue,mid,Quad,oe:player:ns-quad,Nongshim RedForce,oe:team:ns,LeBlanc,2532,0,3,3,4,229,10424,484,32
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Blue,bot,Jiwoo,oe:player:ns-jiwoo,Nongshim RedForce,oe:team:ns,Ezreal,2532,0,4,3,4,240,12498,540,25
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Blue,sup,Peter,oe:player:ns-peter,Nongshim RedForce,oe:team:ns,Tahm Kench,2532,0,1,5,10,33,7524,160,67
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Red,top,Clear,oe:player:bro-clear,BNK FearX,oe:team:bro,Aatrox,2532,1,4,2,5,320,13479,547,45
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Red,jng,Raptor,oe:player:bro-raptor,BNK FearX,oe:team:bro,Wukong,2532,1,4,2,7,195,14148,426,57
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Red,mid,Clozer,oe:player:bro-clozer,BNK FearX,oe:team:bro,Orianna,2532,1,7,2,7,293,14762,665,39
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Red,bot,Diable,oe:player:bro-diable,BNK FearX,oe:team:bro,Jinx,2532,1,6,1,6,366,16487,761,38
+LCK-2026-090,2026-04-14,LCK,Spring,26.09,Red,sup,Rebel,oe:player:bro-rebel,BNK FearX,oe:team:bro,Lulu,2532,1,1,2,9,47,10758,195,82

@@ -62,8 +62,6 @@ export async function getTeams(): Promise<TeamsPayload> {
     return { season: '', patch: '', updated: new Date().toISOString(), teams: [] };
   }
 
-  const teamMetaById = Object.fromEntries(MOCK_TEAMS.teams.map((t) => [t.id, t]));
-
   const records: Record<string, { wins: number; losses: number }> = {};
   for (const g of Object.values(cache.games)) {
     for (const side of ['blue', 'red'] as const) {
@@ -75,14 +73,21 @@ export async function getTeams(): Promise<TeamsPayload> {
     }
   }
 
-  const teams: Team[] = Object.keys(records)
-    .map((tId) => {
-      const meta = teamMetaById[tId];
-      if (!meta) return null;
-      return { ...meta, record: records[tId] } as Team;
-    })
-    .filter((t): t is Team => t !== null)
-    .sort((a, b) => b.record.wins - a.record.wins);
+  const teams: Team[] = MOCK_TEAMS.teams
+    .map((meta) => ({
+      ...meta,
+      record: records[meta.id] ?? { wins: 0, losses: 0 },
+    }))
+    .sort((a, b) => {
+      const aWinRate = a.record.wins + a.record.losses > 0
+        ? a.record.wins / (a.record.wins + a.record.losses)
+        : -1;
+      const bWinRate = b.record.wins + b.record.losses > 0
+        ? b.record.wins / (b.record.wins + b.record.losses)
+        : -1;
+      if (bWinRate !== aWinRate) return bWinRate - aWinRate;
+      return b.record.wins - a.record.wins;
+    });
 
   teams.forEach((t, i) => (t.rank = i + 1));
 

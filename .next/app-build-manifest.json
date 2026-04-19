@@ -36,11 +36,6 @@
       "static/chunks/main-app.js",
       "static/chunks/app/teams/page.js"
     ],
-    "/teams/[id]/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/teams/[id]/page.js"
-    ],
     "/standings/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
@@ -50,11 +45,6 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/schedule/page.js"
-    ],
-    "/_not-found/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/_not-found/page.js"
     ]
   }
 }

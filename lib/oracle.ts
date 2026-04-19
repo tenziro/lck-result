@@ -111,6 +111,7 @@ export function oracleTeamToId(oracleName: string): string {
     'T1': 't1', 'Dplus KIA': 'dk', 'DK': 'dk',
     'KT Rolster': 'kt', 'Kwangdong Freecs': 'kdf',
     'DN FREECS': 'dnf', 'BNK FearX': 'bro',
+    'DRX': 'drx', 'Nongshim RedForce': 'ns', 'NS RedForce': 'ns', 'NS': 'ns',
   };
   return map[oracleName] || oracleName.toLowerCase().replace(/[^a-z0-9]/g, '');
 }

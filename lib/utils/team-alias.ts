@@ -36,6 +36,13 @@ const ALIAS_MAP: Record<string, TeamId> = {
   // BNK FearX (ex-BRO, ex-Brion)
   'bfx': 'bro', 'bnk': 'bro', 'fearx': 'bro', 'bnk fearx': 'bro',
   'bro': 'bro', 'brion': 'bro', 'fredit brion': 'bro',
+
+  // DRX
+  'drx': 'drx',
+
+  // Nongshim RedForce
+  'ns': 'ns', 'nongshim': 'ns', 'nongshim redforce': 'ns', 'nsrf': 'ns',
+  'ns redforce': 'ns', '농심': 'ns', '농심 레드포스': 'ns', '농심레드포스': 'ns',
 };
 
 function normalize(s: string): string {

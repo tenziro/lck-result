@@ -117,5 +117,33 @@ export const MOCK_TEAMS: TeamsPayload = {
         { role: 'SUPPORT', name: 'Rebel',  champion: 'Lulu' },
       ],
     },
+    {
+      id: 'drx', name: 'DRX', nameKo: 'DRX',
+      aliases: ['DRX'],
+      color: '#1d70b8', logo: 'DRX',
+      record: { wins: 6, losses: 11 }, rank: 9,
+      powerRating: 1512, streak: 'L2',
+      roster: [
+        { role: 'TOP',     name: 'Rascal',   champion: 'Jayce' },
+        { role: 'JUNGLE',  name: 'Sponge',   champion: 'Wukong' },
+        { role: 'MID',     name: 'Kyeahoo',  champion: 'Sylas' },
+        { role: 'BOT',     name: 'DeokDam',  champion: 'Jhin' },
+        { role: 'SUPPORT', name: 'BeryL',    champion: 'Bard' },
+      ],
+    },
+    {
+      id: 'ns', name: 'Nongshim RedForce', nameKo: '농심 레드포스',
+      aliases: ['NS', 'Nongshim', 'NSRF', '농심', '농심 레드포스'],
+      color: '#d4162a', logo: 'NS',
+      record: { wins: 3, losses: 14 }, rank: 10,
+      powerRating: 1448, streak: 'L5',
+      roster: [
+        { role: 'TOP',     name: 'DnDn',   champion: 'Gragas' },
+        { role: 'JUNGLE',  name: 'Sylvie', champion: 'Poppy' },
+        { role: 'MID',     name: 'Quad',   champion: 'LeBlanc' },
+        { role: 'BOT',     name: 'Jiwoo',  champion: 'Senna' },
+        { role: 'SUPPORT', name: 'Peter',  champion: 'Tahm Kench' },
+      ],
+    },
   ],
 };
